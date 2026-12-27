@@ -8,7 +8,7 @@ Every plugin has a free edition on WordPress.org that works on its own. Pro edit
 |---|---|---|---|
 | **Eigyo Calendar** | Shows business days, closing days and Japanese national holidays (calculated automatically) on a monthly calendar | [WordPress.org](https://wordpress.org/plugins/eigyo-calendar/) | [Product page (JA)](https://tystudio-jp.github.io/eigyo-calendar/) |
 | **Eigyo Guard** | Sorts sales pitches out of Contact Form 7 inquiries. Checked on your own site; nothing is deleted | [WordPress.org](https://wordpress.org/plugins/tystudio-eigyo-guard/) | [Product page (JA)](https://tystudio-jp.github.io/eigyo-guard/) |
-| **Kessai Guard** | Stops card testing attacks on WooCommerce before an order is created, without a CAPTCHA for customers | [WordPress.org](https://wordpress.org/plugins/tystudio-kessai-guard/) | [Product page (JA)](https://tystudio-jp.github.io/kessai-guard/) |
+| **Kessai Guard** | Stops card testing attacks on WooCommerce before an order is created, without a CAPTCHA for customers | [WordPress.org](https://wordpress.org/plugins/tystudio-kessai-guard/) | [Product page](https://tystudio-jp.github.io/kessai-guard/en/) |
 | **TYStudio Japan Invoice & Consumption Tax for WooCommerce** | Records per-line consumption tax categories and taxes, issues qualified invoices and receipts, lets customers issue their own receipts, and adds monthly reporting and Japanese checkout fields | [WordPress.org](https://wordpress.org/plugins/tystudio-japanese-tax-and-store-records/) | [Product page (JA)](https://tystudio-jp.github.io/shohizei-navi/) |
 | **FoliTY** | Opens, edits and converts Microsoft Publisher (.pub) files on Windows, free for everyone | [Download](https://github.com/TYStudio-JP/FoliTY/releases/latest) | [Website](https://tystudio-jp.github.io/FoliTY/) |
 
@@ -19,7 +19,7 @@ All products: https://tystudio-jp.github.io/en/
 - The free editions are published on the official WordPress.org directory, where new plugins are reviewed by hand before they are listed. Each one has a Live Preview button, so you can try the screens without installing.
 - What each plugin sends, and to whom, is written in its WordPress.org description. The free Eigyo Calendar, Eigyo Guard and TYStudio Japan Invoice & Consumption Tax contact no outside service at all.
 - Pro is sold by Freemius, Inc. (USA) as the seller. 14-day free trial without a card, full refund within 14 days of buying.
-- Yearly plans renew automatically, and you can turn renewal off at any time at https://customers.freemius.com/. If you do, Pro keeps working; only new versions and support stop.
+- Yearly plans renew automatically, and you can turn renewal off at any time at https://customers.freemius.com/. Without renewal, Pro keeps working (only new versions and support stop), except in Kessai Guard, where the Pro features stop and the free protection goes on.
 - The changelog and the code of every free edition are public on WordPress.org.
 - Questions: the support forum of each plugin on WordPress.org.
 - The shops and data in all screenshots are fictional.
@@ -51,7 +51,7 @@ Who makes these, and what you can check before paying: https://tystudio-jp.githu
 - 無料版は WordPress.org の公式ディレクトリで配布しています。新しいプラグインは掲載の前に手作業で確認されます。どれも「ライブプレビュー」で、入れずに画面を試せます。
 - 何をどこへ送るかは、各プラグインの WordPress.org の説明に書いています。営業日カレンダー・営業メールガード・TY 消費税ナビの無料版は、外部のサービスに一切通信しません。
 - Pro の販売元は Freemius, Inc.（米国）です。14日間の無料お試し（カード不要）、購入から14日以内なら全額返金。
-- 年額は1年ごとに自動で更新されます。Freemius のお客様向けページ（https://customers.freemius.com/ ）で、いつでも止められます。止めても Pro はそのまま使えます。止まるのは新しい版とサポートだけです。
+- 年額は1年ごとに自動で更新されます。Freemius のお客様向けページ（https://customers.freemius.com/ ）で、いつでも止められます。止めても Pro はそのまま使えます（止まるのは新しい版とサポートだけ）。Kessai Guard だけは、期限で Pro の機能が止まり、無料版の守りが続きます。
 - 無料版の変更履歴とコードは WordPress.org で公開されています。
 - 質問は、各プラグインの WordPress.org のサポートフォーラムへ。営業メールガード・Kessai Guard・TY 消費税ナビには、日本語のお問い合わせフォームもあります（各紹介ページにリンクがあります）。
 - 画面写真のお店とデータは、すべて架空のものです。
